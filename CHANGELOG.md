@@ -16,6 +16,8 @@ and this project loosely follows [Semantic Versioning](https://semver.org/spec/v
 - `monitoring/alertmanager/alertmanager.generated.yml` is the one plain copy of the Gmail app password, a documented exception to the shared setup, because Alertmanager reads its password only from a file. `scripts/sync-dev-secrets.sh` reads it from the keyring, so `.env` never holds it, and restricts the file to `600` before writing it.
 
 ### Changed
+- `pyproject.toml`, `uv.lock`: moves acidbase from its `v0.3.0` tag to `v0.3.2`.
+  Its shared command group prints `--help` at the terminal's full width instead of Click's 80 columns, and subgroups declared with `@cli.group(...)` now share it, so no listing cuts a description at 45 characters.
 - `pyproject.toml`, `uv.lock`: pins acidbase to its release tag `v0.3.0` instead of the mirror's default branch.
   uv ignores a version floor such as `acidbase>=0.3.0` on a git source, so the tag is what states the acidbase this repo needs, starting with the shared `clean` command it imports.
   A later tag change relocks on the next `uv run`.
