@@ -4,8 +4,8 @@ requires-python = ">=3.12"
 
 [[package]]
 name = "acidbase"
-version = "0.3.2"
-source = { git = "https://github.com/jurdabos/acidbase.git?rev=v0.3.2#7a5ce87d2bb14972e09db32e35b32a4d23b56630" }
+version = "0.3.3"
+source = { git = "https://github.com/jurdabos/acidbase.git?rev=v0.3.3#29c86c7e7ab4b202c16a5109120d71b062de2077" }
 dependencies = [
     { name = "click" },
     { name = "keyring" },
@@ -1134,7 +1134,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "acidbase", git = "https://github.com/jurdabos/acidbase.git?rev=v0.3.2" },
+    { name = "acidbase", git = "https://github.com/jurdabos/acidbase.git?rev=v0.3.3" },
     { name = "anyio", specifier = ">=4.14.2" },
     { name = "authlib", specifier = ">=1.9.0" },
     { name = "certifi", specifier = ">=2026.10.18" },
